@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>George Wambiro Mwangi | Graphic Designer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/examples/js/controls/OrbitControls.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="George Wambiro Mwangi home">
+      <span class="brand-mark">MS</span>
+      <span>
+        <strong>George Wambiro Mwangi</strong>
+        <small>Graphic Designer</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#upload">Upload</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Visual identity, campaigns, packaging, and social media</p>
+        <h1>Bold design for brands that need to stand out.</h1>
+        <p class="desc">
+          I create intentional designs for brands and agencies: logos, marketing layouts, product packages,
+          social media creatives, and campaign visuals that feel clear, memorable, and ready to use.
+        </p>
+        <div class="actions">
+          <a href="#work" class="btn btn-primary">View Work</a>
+          <a href="portfolio-assets/george-wambiro-portfolio.pdf" class="btn btn-secondary" target="_blank" rel="noreferrer">Open PDF</a>
+        </div>
+      </div>
+
+      <div class="hero-showcase" aria-label="Portfolio artwork preview">
+        <div class="portfolio-strip" role="img" aria-label="Portfolio samples by George Wambiro Mwangi"></div>
+        <div class="scene-panel">
+          <div id="three-scene" class="hero-scene" aria-hidden="true"></div>
+          <div class="scene-copy">
+            <span>MS</span>
+            <p>Color-rich, client-ready visual systems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-header">
+        <p class="section-eyebrow">What I Can Do</p>
+        <h2>Design services shaped around your portfolio strengths.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span>01</span>
+          <h3>Visual & Brand Identity</h3>
+          <p>Logo concepts, brand marks, visual direction, and identity layouts for memorable businesses.</p>
+        </article>
+        <article class="service-card">
+          <span>02</span>
+          <h3>Marketing & Advertising</h3>
+          <p>Posters, promotions, campaign artwork, and print-ready pieces built for attention.</p>
+        </article>
+        <article class="service-card">
+          <span>03</span>
+          <h3>Product & Package Design</h3>
+          <p>Labels, package concepts, mockups, and product presentation graphics with shelf impact.</p>
+        </article>
+        <article class="service-card">
+          <span>04</span>
+          <h3>Social Media Design</h3>
+          <p>Consistent digital creatives for feeds, stories, launches, announcements, and events.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="section section-accent">
+      <div class="section-header">
+        <p class="section-eyebrow">Featured Work</p>
+        <h2>A selection from the portfolio.</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card">
+          <div class="work-thumb thumb-brand"></div>
+          <h3>Transport Brand Identity</h3>
+          <p>Vehicle branding, stationery, merchandise, and logo application for a transport brand.</p>
+        </article>
+        <article class="work-card">
+          <div class="work-thumb thumb-marketing"></div>
+          <h3>Marketing Campaigns</h3>
+          <p>Colorful advertising layouts, posters, and promotional compositions for fast recognition.</p>
+        </article>
+        <article class="work-card">
+          <div class="work-thumb thumb-package"></div>
+          <h3>Product Packaging</h3>
+          <p>Package mockups, label systems, and product visuals for retail and digital presentation.</p>
+        </article>
+        <article class="work-card">
+          <div class="work-thumb thumb-social"></div>
+          <h3>Social Media Creatives</h3>
+          <p>High-energy posts and announcement graphics made for mobile-first brand communication.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio-viewer">
+      <div class="portfolio-copy">
+        <p class="section-eyebrow">Portfolio PDF</p>
+        <h2>Your original portfolio is now part of the website.</h2>
+        <p>
+          The site uses visual details from your PDF and keeps the full file available for clients who want to
+          review the original layout.
+        </p>
+        <a href="portfolio-assets/george-wambiro-portfolio.pdf" class="btn btn-primary" target="_blank" rel="noreferrer">View Full PDF</a>
+      </div>
+      <iframe title="George Wambiro Mwangi portfolio PDF" src="portfolio-assets/george-wambiro-portfolio.pdf"></iframe>
+    </section>
+
+    <section id="upload" class="section upload-panel">
+      <div class="upload-copy">
+        <p class="section-eyebrow">Update Portfolio</p>
+        <h2>Upload a newer PDF when your work grows.</h2>
+        <p>Accepted format: PDF. Maximum upload size: 10MB.</p>
+      </div>
+      <form id="uploadForm" class="upload-form">
+        <label for="portfolioPdf">Portfolio PDF</label>
+        <input type="file" id="portfolioPdf" name="portfolioPdf" accept="application/pdf" required />
+        <button type="submit" class="btn btn-primary">Upload PDF</button>
+        <div id="uploadMessage" class="upload-message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>George Wambiro Mwangi. Graphic design portfolio for visual identity, campaigns, packaging, and social media.</p>
+  </footer>
+</body>
+</html>
